@@ -1,0 +1,22 @@
+let box = document.getElementById("box");
+let x = 0;
+let animationId = null;
+
+function move() {
+    x += 2;
+    box.style.left = x + "px";
+    animationId = requestAnimationFrame(move);
+}
+
+function startMove() {
+    if (animationId === null) {
+        move();
+    }
+}
+
+function stopMove() {
+    cancelAnimationFrame(animationId);
+    animationId = null;
+    x = 0;
+    box.style.left = "0px";
+}

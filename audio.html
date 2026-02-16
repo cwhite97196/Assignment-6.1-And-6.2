@@ -1,0 +1,41 @@
+<!-- Christopher White II CSC102 -->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Background Audio</title>
+
+    <!-- Link external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- When user clicks page, music starts once -->
+<body onclick="startMusicOnce()">
+
+<!-- Navigation bar -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="boards.html">Boards</a>
+    <a href="audio.html">Audio</a>
+</nav>
+
+<!-- Page heading -->
+<h2>Audio Test Page</h2>
+
+<!-- Button to play music -->
+<button onclick="playMusic()">Play</button>
+
+<!-- Button to pause music -->
+<button onclick="pauseMusic()">Pause</button>
+
+<!-- Audio element that holds background music -->
+<audio id="bgMusic" loop>
+    <!-- Source file for music -->
+    <source src="audio/us-lab-background.mp3" type="audio/mpeg">
+</audio>
+
+<!-- External JavaScript file -->
+<script src="script.js"></script>
+
+</body>
+</html>
